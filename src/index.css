@@ -1,0 +1,21 @@
+@import '@fontsource-variable/inter';
+@import '@fontsource/jetbrains-mono';
+:root{--bg:#fff;--surface:#F8FAFC;--line:#E2E8F0;--ink:#0F172A;--muted:#64748B;--rec:#DC2626;--ready:#059669;--ready-text:#047857;color-scheme:light}
+*{box-sizing:border-box}body{margin:0;font:14px 'Inter Variable',sans-serif;color:var(--ink);background:var(--bg)}
+.mono{font-family:'JetBrains Mono',monospace;font-variant-numeric:tabular-nums}
+header{height:56px;border-bottom:1px solid var(--line);display:flex;align-items:center;padding:0 24px;gap:8px;font-weight:600;font-size:16px;position:sticky;top:0;background:var(--bg)}
+main{max-width:1280px;margin:0 auto;padding:24px;display:grid;grid-template-columns:minmax(0,68fr) minmax(0,32fr);gap:24px}
+@media(max-width:1023px){main{grid-template-columns:minmax(0,1fr)}}
+.mon{aspect-ratio:16/9;background:var(--surface);border:1px solid var(--line);border-radius:8px;overflow:hidden;position:relative;display:grid;place-items:center;color:var(--muted)}
+.mon video{width:100%;height:100%;object-fit:contain}
+.bar,.panel{border:1px solid var(--line);border-radius:8px;padding:12px;margin-top:16px;display:flex;flex-wrap:wrap;gap:12px;align-items:center}
+.panel{flex-direction:column;align-items:stretch;margin-top:0}
+button,select,input{font:inherit;min-height:40px;border-radius:6px;border:1px solid var(--line);background:#fff;padding:0 12px;color:var(--ink)}
+button{cursor:pointer}button:disabled{opacity:.45;cursor:not-allowed}
+button.p{background:var(--ink);color:#fff;border-color:var(--ink)}button.p:hover:not(:disabled){background:#1E293B}button.d{background:var(--rec);color:#fff;border-color:var(--rec)}
+:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
+.meter{width:80px;height:6px;background:var(--line);border-radius:3px;overflow:hidden}.meter i{display:block;height:100%;background:var(--ready);transform-origin:left}
+.warn{border:1px solid #F59E0B;background:#FFFBEB;color:#92400E;border-radius:6px;padding:8px 12px;margin-top:12px}
+.dot{width:8px;height:8px;border-radius:50%;background:var(--rec);display:inline-block;animation:p 1.2s infinite}
+@keyframes p{50%{opacity:.35}}@media(prefers-reduced-motion:reduce){.dot{animation:none}}
+.notes{max-height:260px;overflow:auto;margin:0;padding:0;list-style:none;color:var(--muted)}
